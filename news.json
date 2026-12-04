@@ -1,10 +1,10 @@
 {
- "latest_build": 23,
- "latest_name": "1.5.0",
- "update_text": "Grimbit 1.5 is here: the Shadow Assassin, Last Stand horde mode, Soul Hunger lifesteal and a brand new camp. Update now!",
- "message_id": "last-stand-1",
- "title": "LAST STAND IS HERE",
- "message": "New in 1.5: Last Stand, an endless horde mode. Pick a card after every wave, stack them into a crazy build and see how far you can push it. Every run starts fresh, so try to break every hero! Also new: the Shadow Assassin (collect every monster card to unlock him), Soul Hunger lifesteal in the Soul Shrine and a redesigned camp. Post your best wave in our Discord!",
+ "latest_build": 24,
+ "latest_name": "1.5.1",
+ "update_text": "Grimbit 1.5.1: Last Stand rebalanced so your build matters more, 3 new cards, hold-to-upgrade and Bulk Sell. Update now!",
+ "message_id": "last-stand-2",
+ "title": "LAST STAND REBALANCED",
+ "message": "Nobody could get past wave 18, so enemies now level up slower and your build really counts. 3 new cards: Fleet Foot (dodge attacks), Untouchable (damage stacks with every kill until you get hit) and Blink Strike (teleport to the toughest enemy). Also new: hold the upgrade buttons to buy fast, Bulk Sell for your bag, and bandit archers' arrows actually hurt now. New records incoming, post your best wave in our Discord!",
  "discord": "https://discord.gg/GvFgmbXvnq",
  "codes": [
   {
