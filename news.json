@@ -35,6 +35,142 @@
     "shards": 75,
     "essence": 15
    }
+  },
+  {
+   "hash": "4e8a7a27f328b2932035fb2c86f3ba8d64d6ee6bccde60ab838b6ef6d54f015c",
+   "_name": "dev test card a3_shocker",
+   "expires": 1798761599,
+   "reward": {
+    "card": "a3_shocker"
+   }
+  },
+  {
+   "hash": "59dfecd3d2b8a20f8182ea903e956809da6128bcdf7f1c85acef9fbda868d0a7",
+   "_name": "dev test card a3_hive",
+   "expires": 1798761599,
+   "reward": {
+    "card": "a3_hive"
+   }
+  },
+  {
+   "hash": "650eaf553711607b2e2c3e037a714e3a2060c2877b406b5299a894d945b0b9fa",
+   "_name": "dev test card a4_heavy",
+   "expires": 1798761599,
+   "reward": {
+    "card": "a4_heavy"
+   }
+  },
+  {
+   "hash": "232fc0e9ed37a413e21a72b2892e7e9267e0ce1fa46d2a41b2de9a24f8779a44",
+   "_name": "dev test card a4_bomber",
+   "expires": 1798761599,
+   "reward": {
+    "card": "a4_bomber"
+   }
+  },
+  {
+   "hash": "a203a74e40bb8ce63982f63056b948f41f24ccad5e13aae44f423c06b14526e8",
+   "_name": "dev test card a4_hellbot",
+   "expires": 1798761599,
+   "reward": {
+    "card": "a4_hellbot"
+   }
+  },
+  {
+   "hash": "7b27b0bc21f750eb0fadf9bf8d46145bc0aad73507f46fd791a7b688fa6bfd54",
+   "_name": "dev test card a4_rival",
+   "expires": 1798761599,
+   "reward": {
+    "card": "a4_rival"
+   }
+  },
+  {
+   "hash": "b95e0192f36717d2ce9c976a86c79232a1f914187b715fd9f3d7ab045371c4ba",
+   "_name": "dev test card a4_boss",
+   "expires": 1798761599,
+   "reward": {
+    "card": "a4_boss"
+   }
+  },
+  {
+   "hash": "72a0363c08eb623caa27bbe93fc0017448bdb19298ef1e2e3958b734925f371f",
+   "_name": "dev test card a5_guardian",
+   "expires": 1798761599,
+   "reward": {
+    "card": "a5_guardian"
+   }
+  },
+  {
+   "hash": "984d99f8e5f508e11dbd942d61a0e0dcfa0d0cb5dc8f25c57162c088ab8f2476",
+   "_name": "dev test card a5_shielder",
+   "expires": 1798761599,
+   "reward": {
+    "card": "a5_shielder"
+   }
+  },
+  {
+   "hash": "0d1e7390d96797902fbfae125c0e9ff0099d070c6c5bd2d3b01826e707af7df7",
+   "_name": "dev test card a5_flamer",
+   "expires": 1798761599,
+   "reward": {
+    "card": "a5_flamer"
+   }
+  },
+  {
+   "hash": "4bb11bdd1004465e731f34c6cd5c0e38d7309706ba2664785d5964541dc7e44c",
+   "_name": "dev test card a5_rival",
+   "expires": 1798761599,
+   "reward": {
+    "card": "a5_rival"
+   }
+  },
+  {
+   "hash": "62d15b74240a67188b8777206e7b58dea9f03104ca03facc6cc641a6d63ed5c5",
+   "_name": "dev test card a5_boss",
+   "expires": 1798761599,
+   "reward": {
+    "card": "a5_boss"
+   }
+  },
+  {
+   "hash": "69e5e6d3d3f40827cb3fca39765dba0d4c76c3eafa3cf13008b3f5479bc3aa1d",
+   "_name": "dev test card a6_archer",
+   "expires": 1798761599,
+   "reward": {
+    "card": "a6_archer"
+   }
+  },
+  {
+   "hash": "f3c8eb343e8a089ede6dc7f9e0f585cd0d8ac7cd8a25af24905feb8ca72b16b2",
+   "_name": "dev test card a6_armored",
+   "expires": 1798761599,
+   "reward": {
+    "card": "a6_armored"
+   }
+  },
+  {
+   "hash": "340398aec9ed9dc896fc4b3c3c0c7fad13151bb7dc1f1e57eec19e4a5666c286",
+   "_name": "dev test card a6_summoner",
+   "expires": 1798761599,
+   "reward": {
+    "card": "a6_summoner"
+   }
+  },
+  {
+   "hash": "fef76910c08bfa6a0602f1cbda5666ba8d08f1ce4d281185aaadde0ecf0f20f3",
+   "_name": "dev test card a6_warden",
+   "expires": 1798761599,
+   "reward": {
+    "card": "a6_warden"
+   }
+  },
+  {
+   "hash": "0c704cc450231a43dc78c1afbb523a7fa74c7233acb2616657e8bb30e63c045a",
+   "_name": "dev test card a6_boss",
+   "expires": 1798761599,
+   "reward": {
+    "card": "a6_boss"
+   }
   }
  ]
 }
