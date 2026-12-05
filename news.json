@@ -25,6 +25,16 @@
     "item": 3,
     "shards": 100
    }
+  },
+  {
+   "hash": "d7caedb52de20a271d9f82209a183cf05a02536b61b1a65ffd0ef5a43c272239",
+   "_name": "LASTSTAND (Discord, Last Stand rebalance)",
+   "expires": 1797724799,
+   "reward": {
+    "gold_seconds": 10800,
+    "shards": 75,
+    "essence": 15
+   }
   }
  ]
 }
