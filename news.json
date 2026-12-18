@@ -186,6 +186,14 @@
           "bm_robot"
         ]
       }
+    },
+    {
+      "hash": "0dec9be11e8bbfa477c5c92fc320c770f1e150a29cdeaee98e5f0304e89af4a9",
+      "_name": "Wasp card fix (one-off)",
+      "expires": 1798243199,
+      "reward": {
+        "card": "a3_wasp"
+      }
     }
   ]
 }
