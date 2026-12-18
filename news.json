@@ -1,10 +1,10 @@
 {
- "latest_build": 28,
- "latest_name": "1.6.0",
- "update_text": "Grimbit 1.6 Christmas update: Frost Colossus event, Frostfall battle pass, new winter and Christmas skins, hero passives and a skeleton army in Last Stand. Update now!",
- "message_id": "christmas-1-6",
- "title": "THE CHRISTMAS UPDATE IS HERE",
- "message": "Grimbit 1.6 is out! The Frost Colossus arrives on 19 Dec, so get strong before it wakes. The Frostfall battle pass has new winter skins, and there are new Christmas skins including the Blood Reaper. Every hero now has 3 passives that unlock as you level and stay through Rebirth. In Last Stand, the Warband card raises a skeleton army. Plus pet fixes and lots of polish. Come say hi in our Discord!",
+ "latest_build": 32,
+ "latest_name": "1.6.1",
+ "update_text": "Grimbit 1.6.1 is out: smoother scrolling, louder music, combo counter and loot pop-ups moved up, plus fixes. Update now before the Frost Colossus wakes!",
+ "message_id": "update-1-6-1",
+ "title": "1.6.1 IS OUT",
+ "message": "A quick polish update before the Frost Colossus arrives on 19 Dec. Scrolling is smoother everywhere, especially the store. Music is louder, loot pop-ups and the combo counter now sit at the top of the screen, hero stats include your passives, and the AUTO button is always there. Season 1 premium players who finished the pass early get their Blood Moon skins back automatically. Thanks for all the feedback, keep it coming in our Discord!",
  "discord": "https://discord.gg/GvFgmbXvnq",
  "codes": [
   {
