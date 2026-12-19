@@ -1,10 +1,10 @@
 {
-  "latest_build": 32,
-  "latest_name": "1.6.1",
-  "update_text": "Grimbit 1.6.1 is out: smoother scrolling, louder music, combo counter and loot pop-ups moved up, plus fixes. Update now before the Frost Colossus wakes!",
-  "message_id": "update-1-6-1",
-  "title": "1.6.1 IS OUT",
-  "message": "A quick polish update before the Frost Colossus arrives on 19 Dec. Scrolling is smoother everywhere, especially the store. Music is louder, loot pop-ups and the combo counter now sit at the top of the screen, hero stats include your passives, and the AUTO button is always there. Season 1 premium players who finished the pass early get their Blood Moon skins back automatically. Thanks for all the feedback, keep it coming in our Discord!",
+  "latest_build": 33,
+  "latest_name": "1.6.2",
+  "update_text": "Grimbit 1.6.2 is out: the Wasp card drops properly now and the Frost Colossus leaderboard is live. Update now!",
+  "message_id": "update-1-6-2",
+  "title": "1.6.2 IS OUT",
+  "message": "Quick fix update for the Frost Colossus event. The Wasp card (3-6) now drops from Hive wasps, and newer players get the free Wasp card once they reach area 3. The Frost Colossus leaderboard is live, so your felled count shows up. The event results screen now shows how many hits you landed on the community Colossus. Thanks for the reports, keep them coming in our Discord!",
   "discord": "https://discord.gg/GvFgmbXvnq",
   "codes": [
     {
