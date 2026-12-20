@@ -1,10 +1,10 @@
 {
-  "latest_build": 33,
-  "latest_name": "1.6.2",
-  "update_text": "Grimbit 1.6.2 is out: the Wasp card drops properly now and the Frost Colossus leaderboard is live. Update now!",
-  "message_id": "update-1-6-2",
-  "title": "1.6.2 IS OUT",
-  "message": "Quick fix update for the Frost Colossus event. The Wasp card (3-6) now drops from Hive wasps, and newer players get the free Wasp card once they reach area 3. The Frost Colossus leaderboard is live, so your felled count shows up. The event results screen now shows how many hits you landed on the community Colossus. Thanks for the reports, keep them coming in our Discord!",
+  "latest_build": 34,
+  "latest_name": "1.6.3",
+  "update_text": "Grimbit 1.6.3 is out: a Christmas gift is waiting for you from 24 Dec, plus the new Fairy Lights aura. Update now!",
+  "message_id": "update-1-6-3",
+  "title": "1.6.3 IS OUT",
+  "message": "Merry Christmas from Grimbit! Open the game any time from 24 Dec to 6 Jan for a free gift: gold, Dark Shards, Void Essence, an Epic item and the new Fairy Lights hero aura. You can switch auras in Settings. The Ancient Guardian's basic bolt now pierces through every enemy in its path, and scroll bars are bigger and easier to grab. Thanks for an amazing first year, see you in the Discord!",
   "discord": "https://discord.gg/GvFgmbXvnq",
   "codes": [
     {
