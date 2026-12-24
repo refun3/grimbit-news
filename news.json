@@ -194,6 +194,16 @@
       "reward": {
         "card": "a3_wasp"
       }
+    },
+    {
+      "hash": "12e9624c502815b07c99b1e87bfede7d490948ec43382959c9a2860c6a900c3a",
+      "_name": "MERRYGRIMBIT (Discord, Christmas 2026)",
+      "expires": 1799020799,
+      "reward": {
+        "gold_seconds": 14400,
+        "shards": 150,
+        "essence": 25
+      }
     }
   ]
 }
